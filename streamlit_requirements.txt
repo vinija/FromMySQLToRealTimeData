@@ -1,0 +1,6 @@
+# Streamlit App Requirements
+streamlit>=1.28.0
+plotly>=5.15.0
+pandas>=1.5.0
+mysql-connector-python>=8.0.0
+redis>=4.0.0

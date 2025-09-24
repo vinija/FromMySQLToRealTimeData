@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MySQL Scaling Demo - Instructions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            color: #1f77b4;
+            margin-bottom: 30px;
+        }
+        .step {
+            background: #f8f9fa;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 4px solid #1f77b4;
+            border-radius: 5px;
+        }
+        .code {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: monospace;
+            margin: 10px 0;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .warning {
+            background: #fff3cd;
+            color: #856404;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="header">🗄️ MySQL Scaling Demo</h1>
+        <h2>From Single Instance to Real-Time Architecture</h2>
+        
+        <div class="success">
+            <strong>✅ Demo Files Ready!</strong><br>
+            All the demo files have been created successfully. Now let's get the Streamlit app running.
+        </div>
+        
+        <h3>🚀 How to Run the Demo</h3>
+        
+        <div class="step">
+            <h4>Option 1: Direct Command (Recommended)</h4>
+            <p>Open Terminal and run:</p>
+            <div class="code">
+cd /Users/vinija/Desktop/SSWebinar<br>
+streamlit run streamlit_demo_simple.py --server.port 8501
+            </div>
+        </div>
+        
+        <div class="step">
+            <h4>Option 2: Using Python Module</h4>
+            <p>If the above doesn't work, try:</p>
+            <div class="code">
+cd /Users/vinija/Desktop/SSWebinar<br>
+python -m streamlit run streamlit_demo_simple.py --server.port 8501
+            </div>
+        </div>
+        
+        <div class="step">
+            <h4>Option 3: Using Full Path</h4>
+            <p>If you have conda/miniconda:</p>
+            <div class="code">
+cd /Users/vinija/Desktop/SSWebinar<br>
+/Users/vinija/opt/miniconda3/bin/streamlit run streamlit_demo_simple.py --server.port 8501
+            </div>
+        </div>
+        
+        <div class="warning">
+            <strong>⚠️ If Streamlit is not installed:</strong><br>
+            Run: <code>pip install streamlit plotly pandas</code>
+        </div>
+        
+        <h3>🌐 Access the Demo</h3>
+        <p>Once Streamlit is running, open your browser and go to:</p>
+        <div class="code">
+http://localhost:8501
+        </div>
+        
+        <h3>🎮 Demo Features</h3>
+        <ul>
+            <li><strong>📊 Performance Overview</strong> - Key metrics and visualizations</li>
+            <li><strong>🔍 Query Optimization</strong> - Before/after comparisons with live simulation</li>
+            <li><strong>🏊 Connection Pooling</strong> - Performance vs thread count analysis</li>
+            <li><strong>⚡ Redis Caching</strong> - Cache hit rates and performance gains</li>
+            <li><strong>🏗️ Architecture Evolution</strong> - Timeline of scaling approaches</li>
+            <li><strong>💰 Cost Analysis</strong> - ROI calculators and cost breakdowns</li>
+            <li><strong>📈 Case Studies</strong> - Real-world success stories</li>
+            <li><strong>🎮 Interactive Demos</strong> - Hands-on simulations and builders</li>
+        </ul>
+        
+        <h3>🔧 Troubleshooting</h3>
+        <div class="step">
+            <h4>Port Already in Use</h4>
+            <p>If port 8501 is busy, try a different port:</p>
+            <div class="code">
+streamlit run streamlit_demo_simple.py --server.port 8502
+            </div>
+        </div>
+        
+        <div class="step">
+            <h4>Permission Issues</h4>
+            <p>If you get permission errors:</p>
+            <div class="code">
+chmod +x /Users/vinija/Desktop/SSWebinar/start_demo.sh<br>
+./start_demo.sh
+            </div>
+        </div>
+        
+        <div class="success">
+            <strong>🎉 Ready to Demo!</strong><br>
+            Once the app is running, you'll have a professional, interactive demo ready for your webinar!
+        </div>
+        
+        <h3>📞 Need Help?</h3>
+        <p>If you're still having issues, try:</p>
+        <ul>
+            <li>Restart your terminal</li>
+            <li>Check if Streamlit is installed: <code>streamlit --version</code></li>
+            <li>Try running from a different directory</li>
+            <li>Check if port 8501 is free: <code>lsof -i :8501</code></li>
+        </ul>
+    </div>
+</body>
+</html>
